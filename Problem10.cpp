@@ -46,11 +46,10 @@ int main()
     short Year = ReadNumber("Please enter a Year: ");
     short Month = ReadNumber("Please enter a Month: ");
     short Day = ReadNumber("Please enter a Day: ");
-    int Days = GetDaysFromBeginningOfYear(Year, Month, Day);
+    int DaysOrderInYear = GetDaysFromBeginningOfYear(Year, Month, Day);
 
-cout << "\nDays from the beginning of the year is "
-     << Days << endl;
-    GetDaysFromBeginningOfYear( Year,  Month,  Day);
+cout << "\nDays from the beginning of the year is "<< DaysOrderInYear << endl;
+ 
 
     return 0;
 }
